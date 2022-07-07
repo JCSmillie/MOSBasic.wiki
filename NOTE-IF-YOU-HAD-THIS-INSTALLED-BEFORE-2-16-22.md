@@ -1,0 +1,1 @@
+NOTE IF YOU HAD THIS INSTALLED BEFORE 2/16/22 YOU MUST DELETE YOUR CONFIG FILE AND RUN THE "Run me First" script again. This will ensure you have support for new features for dumping Mac data, groups, and proper python support.
